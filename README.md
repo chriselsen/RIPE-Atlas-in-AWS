@@ -29,6 +29,7 @@ Combined with the EC2 Reachability Test IP targets for [IPv4](http://ec2-reachab
 | [1000640](https://atlas.ripe.net/probes/1000640/) |	16509 | 16509 | <img src="../../raw/main/images/flags/ca.svg" width="25px"> Canada | Canada (West) | ca-west-1 |
 | [1004598](https://atlas.ripe.net/probes/1004598/) |	16509 | 16509 | <img src="../../raw/main/images/flags/mx.svg" width="25px"> Mexico | Mexico (Central) | mx-central-1 |
 | [1000709](https://atlas.ripe.net/probes/1000709/) |	16509 | 16509 | <img src="../../raw/main/images/flags/br.svg" width="25px"> Brazil | South America (São Paulo) | sa-east-1 |
+| [1004605](https://atlas.ripe.net/probes/1004605/) |	16509 | 16509 | <img src="../../raw/main/images/flags/cl.svg" width="25px"> Chile | South America (Chile) | sa-west-1 |
 | [1000566](https://atlas.ripe.net/probes/1000566/) |	16509 | 16509 | <img src="../../raw/main/images/flags/de.svg" width="25px"> Germany | Europe (Frankfurt) | eu-central-1 |
 | [1004986](https://atlas.ripe.net/probes/1004986/) |	16509 | 16509 | <img src="../../raw/main/images/flags/ch.svg" width="25px"> Switzerland | Europe (Zurich) | eu-central-2 |
 | [1003374](https://atlas.ripe.net/probes/1003374/) |	16509 | 16509 | <img src="../../raw/main/images/flags/se.svg" width="25px"> Sweden | Europe (Stockholm) | eu-north-1 |
